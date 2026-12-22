@@ -1,0 +1,217 @@
+.farm-page {
+  width: min(92%, 76rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+
+.farm-page p {
+  line-height: 1.75;
+}
+
+.farm-eyebrow {
+  margin-bottom: 0.55rem;
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+/* Sidans inledning */
+.farm-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+.farm-intro h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 6vw, 4.4rem);
+  line-height: 1.05;
+}
+
+.farm-intro__lead {
+  font-size: clamp(1.08rem, 2vw, 1.25rem);
+}
+
+.farm-intro__content > p + p {
+  margin-top: 1rem;
+}
+
+.farm-intro__media {
+  overflow: hidden;
+  background: #e8dfd0;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.farm-intro__media img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: center 58%;
+}
+
+.farm-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 1.4rem;
+  padding: 0.7rem 1.1rem;
+  color: white;
+  background: var(--dark);
+  border: 1px solid var(--dark);
+  border-radius: 999px;
+  font-weight: 700;
+  text-align: center;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.farm-button:hover {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.farm-section-heading {
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.farm-section-heading h2,
+.farm-cta h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.8rem, 4vw, 2.65rem);
+  line-height: 1.15;
+}
+
+.farm-feature-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.farm-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: hidden;
+  background: rgba(255, 247, 234, 0.82);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(37, 33, 29, 0.07);
+}
+
+.farm-feature__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.farm-feature__content h3 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.farm-feature__content > p + p {
+  margin-top: 0.8rem;
+}
+
+.farm-feature__media {
+  min-height: 22rem;
+  background: #e8dfd0;
+}
+
+.farm-feature__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.farm-feature__image--sheep {
+  object-position: center 68%;
+}
+
+.farm-feature--image-left .farm-feature__content {
+  grid-column: 2;
+}
+
+.farm-feature--image-left .farm-feature__media {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.farm-cta {
+  max-width: 48rem;
+  margin: clamp(4rem, 8vw, 7rem) auto 0;
+  padding: clamp(1.5rem, 5vw, 2.75rem);
+  text-align: center;
+  background: rgba(255, 247, 234, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+}
+
+.farm-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.farm-button--outline {
+  color: var(--dark);
+  background: transparent;
+}
+
+.farm-button--outline:hover {
+  color: white;
+}
+
+@media (max-width: 760px) {
+  .farm-intro,
+  .farm-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .farm-intro {
+    gap: 1.75rem;
+  }
+
+  .farm-intro__media img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .farm-feature--image-left .farm-feature__content,
+  .farm-feature--image-left .farm-feature__media {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .farm-feature__media {
+    min-height: 17rem;
+  }
+
+}
+
+@media (max-width: 520px) {
+  .farm-page {
+    width: calc(100% - 2rem);
+  }
+
+  .farm-intro h1 {
+    font-size: 2.6rem;
+  }
+
+  .farm-feature__content,
+  .farm-cta {
+    padding: 1.35rem;
+  }
+
+  .farm-button,
+  .farm-cta__actions {
+    width: 100%;
+  }
+}

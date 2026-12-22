@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a5e3a">
+    <meta name="description" content="Mogården är en småskalig gårdsbutik utanför Sollebrunn med svensk honung, handgjorda bivaxljus, fårplädar av eget fårskinn och ullhantverk.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sv_SE">
+    <meta property="og:title" content="Mogården | Honung, bivaxljus och ull i Gendalen">
+    <meta property="og:description" content="Småskaliga gårdsprodukter från Gendalen utanför Sollebrunn: egen honung, handgjorda bivaxljus, fårskinn och ullhantverk.">
+    <meta property="og:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta property="og:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mogården | Honung, bivaxljus och ull i Gendalen">
+    <meta name="twitter:description" content="Småskaliga gårdsprodukter från Gendalen utanför Sollebrunn: egen honung, handgjorda bivaxljus, fårskinn och ullhantverk.">
+    <meta name="twitter:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta name="twitter:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <title>Mogården | Honung, bivaxljus och ull i Gendalen</title>
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/bildspel.js"></script>
+    <script defer src="./js/produkter.js"></script>
+    <script defer src="./js/produktkort.js"></script>
+    <script defer src="./js/copyright.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Mogården",
+        "description": "Småskalig gårdsbutik med honung, bivaxljus, fårskinn och ullhantverk.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gennevedsvägen 114",
+          "postalCode": "441 74",
+          "addressLocality": "Sollebrunn",
+          "addressCountry": "SE"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Sverige"
+        },
+        "sameAs": [
+          "https://www.instagram.com/mogardensegna/",
+          "https://www.facebook.com/profile.php?id=100067605017868"
+        ]
+      }
+    </script>
+  </head>
+
+  <body data-order-page="./html/bestallning.html">
+    <header>
+      <input type="checkbox" id="hamburger" aria-label="Öppna eller stäng menyn" aria-controls="main-navigation">
+      <label for="hamburger" class="hamburger-container" aria-hidden="true">
+        <span class="hamburger-icons"></span>
+      </label>
+
+      <nav id="main-navigation" class="hamburger-overlay" aria-label="Huvudmeny">
+        <div id="logo">
+          <a href="./index.html" aria-label="Mogårdens startsida">
+            <span class="logo">Mogården</span>
+          </a>
+        </div>
+        <hr class="logo-linje">
+        <ul role="list" class="nav-list">
+          <li class="nav-item"><a href="./html/pagarden.html">På gården</a></li>
+          <li class="nav-item"><a href="./html/bi.html">Gårdsprodukter</a></li>
+          <li class="nav-item"><a href="./html/kurser.html">Kurser</a></li>
+          <li class="nav-item"><a href="./html/harfinnsvi.html">Här finns vi</a></li>
+          <li class="nav-item"><a href="./html/galleri.html">Galleri</a></li>
+          <li class="nav-item"><a href="./html/kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mg-cart-toggle" class="mg-cart-toggle"
+              aria-label="Öppna varukorg" aria-controls="mg-cart-panel" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="mg-cart-badge" class="mg-cart-badge" hidden>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="pk" id="season-products">
+        <h1 class="pk__title">Säsongens produkter</h1>
+        <p class="pk__subtitle">Lokalt, småskaligt och i säsong. Välj en produkt för mer information.</p>
+
+        <!-- Välj kort i js/produkter.js. -->
+        <div class="pk-grid" data-product-list="featured"></div>
+
+        <noscript>
+          <p class="product-noscript">
+            Produktlistan behöver JavaScript. Du kan ändå <a href="./html/kontakt.html">kontakta oss</a>
+            så berättar vi vad som finns just nu.
+          </p>
+        </noscript>
+
+        <a class="pk__all-products" href="./html/bi.html">Se alla gårdsprodukter</a>
+      </section>
+
+      <section class="slideshow" aria-label="Bilder från Mogården">
+        <div class="slideshow-container">
+          <!-- Bilderna visas i ordningen nedan. -->
+          <div class="mySlides fade">
+            <img src="./img/bildspel/gardsvagen.webp" alt="Grusvägen mellan träden in till Mogården" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <div class="mySlides fade" hidden>
+            <img src="./img/bildspel/far-pa-bete.webp" alt="Får som betar på gårdens äng" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <div class="mySlides fade" hidden>
+            <img src="./img/bildspel/bin-pa-honungsram.webp" alt="Bin på en gyllene honungsram" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <div class="mySlides fade" hidden>
+            <img src="./img/bildspel/applen-pa-garden.webp" alt="Röda äpplen på gårdens äppelträd" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <div class="mySlides fade" hidden>
+            <img src="./img/bildspel/handrullade-bivaxljus.webp" alt="Handrullade bivaxljus på en träbänk" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <div class="mySlides fade" hidden>
+            <img src="./img/bildspel/kvall-over-garden.webp" alt="Fåglar på kvällshimlen över gården" width="1120" height="840" loading="lazy" decoding="async">
+          </div>
+
+          <button type="button" class="prev" data-slide="prev" aria-label="Föregående bild">❮</button>
+          <button type="button" class="next" data-slide="next" aria-label="Nästa bild">❯</button>
+        </div>
+
+        <div class="dots" role="group" aria-label="Välj bild"></div>
+        <p id="slide-status" class="visually-hidden" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-heading">Hitta till oss</p>
+          <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          <p>Besök i gårdsbutiken på förfrågan.</p>
+        </div>
+
+        <div class="social-icons" role="navigation" aria-label="Mogården i sociala medier">
+          <a href="https://www.instagram.com/mogardensegna/">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100067605017868">Facebook</a>
+        </div>
+
+        <div class="footer-right">
+          <p class="footer-heading">Kontakta oss</p>
+          <p><a href="./html/kontakt.html#contact-form-title">Kontaktformulär</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-copyright></p>
+        <nav aria-label="Juridisk information">
+          <a href="./html/villkor.html">Köpvillkor och företagsuppgifter</a>
+          <a href="./html/integritet.html">Integritet och personuppgifter</a>
+          <a href="./html/angra-kop.html">Ångra ett köp</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

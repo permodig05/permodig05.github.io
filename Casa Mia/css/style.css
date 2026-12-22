@@ -34,11 +34,15 @@ nav{
 justify-content: center;
 align-items: center;
 font-family: 'Lobster', sans-serif;
-font-size: 3rem;
+}
+.logoc{
+  max-width: 8rem;
+  max-height: 8rem;
+  padding: 0.3rem;
 }
 .logo-t{
   color: antiquewhite;
-  font-size: 5rem;
+  font-size: 7rem;
   text-align: center;
 }
 h1.logo{
@@ -54,8 +58,9 @@ h1.logo{
     display: flex;
     text-align: center;
     justify-content: center;
-    gap: 4rem; 
-    font-size: 1.25rem;
+    gap: 7rem; 
+    font-size: 1.75rem;
+    transform: translate(-0%, -50%);
     z-index: 999;
 }
 .nav-item a{

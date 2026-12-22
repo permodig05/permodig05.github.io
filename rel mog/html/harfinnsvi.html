@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a5e3a">
+    <meta name="description" content="Besök Mogårdens gårdsbutik i Sollebrunn, hämta beställningar i Lilla Edet eller se vilka marknader vi deltar på.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Här finns vi | Mogården">
+    <meta property="og:description" content="Besök Mogårdens gårdsbutik i Sollebrunn, hämta beställningar i Lilla Edet eller se vilka marknader vi deltar på.">
+    <meta property="og:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta property="og:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Här finns vi | Mogården">
+    <meta name="twitter:description" content="Besök Mogårdens gårdsbutik i Sollebrunn, hämta beställningar i Lilla Edet eller se vilka marknader vi deltar på.">
+    <meta name="twitter:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta name="twitter:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <title>Här finns vi | Mogården</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/harfinnsvi.css">
+    <script defer src="../js/produkter.js"></script>
+    <script defer src="../js/produktkort.js"></script>
+    <script defer src="../js/copyright.js"></script>
+  </head>
+
+  <body class="subpage" data-order-page="./bestallning.html">
+    <header>
+      <input type="checkbox" id="hamburger" aria-label="Öppna eller stäng menyn" aria-controls="main-navigation">
+      <label for="hamburger" class="hamburger-container" aria-hidden="true">
+        <span class="hamburger-icons"></span>
+      </label>
+
+      <nav id="main-navigation" class="hamburger-overlay" aria-label="Huvudmeny">
+        <div id="logo">
+          <a href="../index.html" aria-label="Mogårdens startsida">
+            <span class="logo">Mogården</span>
+          </a>
+        </div>
+        <hr class="logo-linje">
+        <ul role="list" class="nav-list">
+          <li class="nav-item"><a href="./pagarden.html">På gården</a></li>
+          <li class="nav-item"><a href="./bi.html">Gårdsprodukter</a></li>
+          <li class="nav-item"><a href="./kurser.html">Kurser</a></li>
+          <li class="nav-item"><a href="./harfinnsvi.html" aria-current="page">Här finns vi</a></li>
+          <li class="nav-item"><a href="./galleri.html">Galleri</a></li>
+          <li class="nav-item"><a href="./kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mg-cart-toggle" class="mg-cart-toggle"
+              aria-label="Öppna varukorg" aria-controls="mg-cart-panel" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="mg-cart-badge" class="mg-cart-badge" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="where-page">
+      <section class="where-intro" aria-labelledby="where-title">
+        <div class="where-intro__content">
+          <p class="where-eyebrow">Gårdsbutik, utlämning och marknader</p>
+          <h1 id="where-title">Här finns vi</h1>
+          <p class="where-intro__lead">Handla i gårdsbutiken, hämta en beställning eller träffa oss på en lokal marknad.</p>
+          <p>Här samlar vi våra försäljningsplatser. Marknadsdatum uppdateras efter hand som de blir bokade.</p>
+
+          <nav class="where-shortcuts" aria-label="Gå direkt till en del av sidan">
+            <a href="#gardsbutiken">Gårdsbutiken</a>
+            <a href="#utlamning">Utlämning</a>
+            <a href="#marknader">Marknader</a>
+          </nav>
+        </div>
+
+        <div class="where-intro__media">
+          <img src="../img/gardplan1-optimized.jpg" alt="Mogårdens röda gårdsbyggnader" width="1200" height="1600" fetchpriority="high" decoding="async">
+        </div>
+      </section>
+
+      <!--
+        ENKEL REDIGERING
+        Lägg till kort: kopiera allt mellan START och SLUT.
+        Lägg till datum: kopiera en hel DATUMRAD.
+        Dölj kort: lägg till hidden före >, så här: <article class="place-card" hidden>.
+        Ta bort: radera allt mellan START och SLUT.
+      -->
+
+      <section id="gardsbutiken" class="where-section" aria-labelledby="shop-title">
+        <div class="where-section__heading">
+          <h2 id="shop-title">Gårdsbutiken</h2>
+          <p>Gårdsbutiken är öppen på förfrågan. Skicka en bokningsförfrågan och invänta vår bekräftelse innan du kommer.</p>
+        </div>
+
+        <!-- START: GÅRDSBUTIK -->
+        <article class="place-card place-card--featured">
+          <div>
+            <p class="place-card__type">Endast bokade besök</p>
+            <h3>Mogårdens gårdsbutik</h3>
+            <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          </div>
+
+          <ul class="place-card__details" role="list">
+            <li><strong>Öppettider:</strong> På förfrågan.</li>
+            <li><strong>Bokning:</strong> Skicka en förfrågan via kontaktformuläret och invänta bekräftelse.</li>
+          </ul>
+
+          <div class="place-card__actions">
+            <a class="where-button" href="./kontakt.html#contact-form-title">Boka besök i gårdsbutiken</a>
+            <a class="where-button where-button--outline"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Gennevedsv%C3%A4gen+114%2C+441+74+Sollebrunn">Visa vägbeskrivning</a>
+          </div>
+        </article>
+        <!-- SLUT: GÅRDSBUTIK -->
+      </section>
+
+      <section id="utlamning" class="where-section" aria-labelledby="pickup-title">
+        <div class="where-section__heading">
+          <p class="where-eyebrow">Hämta din beställning</p>
+          <h2 id="pickup-title">Utlämningsställen</h2>
+          <p>Beställ först och välj sedan utlämning tillsammans med oss. Fler utlämningsställen kan tillkomma.</p>
+        </div>
+
+        <div class="place-grid">
+          <!-- START: UTLÄMNINGSSTÄLLE -->
+          <article class="place-card">
+            <p class="place-card__type">Utlämning efter beställning</p>
+            <h3>Lilla Edet</h3>
+            <ul class="place-card__details" role="list">
+              <li><strong>Utlämning:</strong> Tillgänglig när du har gjort en beställning.</li>
+              <li><strong>Information:</strong> Plats och tid meddelas i samband med beställningen.</li>
+            </ul>
+            <a class="place-card__link" href="./bi.html">Se produkter och börja beställa</a>
+          </article>
+          <!-- SLUT: UTLÄMNINGSSTÄLLE -->
+
+          <!-- Kopiera kortet ovan för att lägga till ett utlämningsställe. -->
+        </div>
+      </section>
+
+      <section id="marknader" class="where-section" aria-labelledby="market-title">
+        <div class="where-section__heading">
+          <p class="where-eyebrow">Möt oss ute på marknad</p>
+          <h2 id="market-title">Marknader vi brukar besöka</h2>
+          <p>Vi deltar på flera marknadsdagar under året. Aktuella datum och tider publiceras här när de är bokade.</p>
+        </div>
+
+        <div class="place-grid place-grid--markets">
+          <!-- START: MARKNAD -->
+          <article class="place-card">
+            <p class="place-card__type">Maj till oktober 2027</p>
+            <h3>Nossebro marknad</h3>
+            <p class="place-card__location"><strong>Plats:</strong> Nossebro</p>
+            <p>Vi finns på plats sista onsdagen varje månad från maj till oktober.</p>
+            <ul class="market-date-list" role="list">
+              <!-- START: DATUMRAD. Kopiera för varje nytt datum. -->
+              <li><strong><time datetime="2027-05-26">26 maj</time></strong></li>
+              <!-- SLUT: DATUMRAD -->
+              <li><strong><time datetime="2027-06-30">30 juni</time></strong></li>
+              <li><strong><time datetime="2027-07-28">28 juli</time></strong></li>
+              <li><strong><time datetime="2027-08-25">25 augusti</time></strong></li>
+              <li><strong><time datetime="2027-09-29">29 september</time></strong></li>
+              <li><strong><time datetime="2027-10-27">27 oktober</time></strong></li>
+            </ul>
+          </article>
+          <!-- SLUT: MARKNAD -->
+
+          <!-- START: MARKNAD -->
+          <article class="place-card">
+            <p class="place-card__type">Trädgårdsmarknad</p>
+            <h3>Trädgårdsdagar i Sollebrunn</h3>
+            <p class="place-card__location"><strong>Plats:</strong> Sollebrunn</p>
+            <ul class="market-date-list" role="list">
+              <!-- START: DATUMRAD. Kopiera för varje nytt datum. -->
+              <li><strong>Datum meddelas</strong><span>Tid meddelas</span></li>
+              <!-- SLUT: DATUMRAD -->
+            </ul>
+          </article>
+          <!-- SLUT: MARKNAD -->
+
+          <!-- START: MARKNAD -->
+          <article class="place-card">
+            <p class="place-card__type">Flera datum under året</p>
+            <h3>Kville Saluhall</h3>
+            <p class="place-card__location"><strong>Plats:</strong> Kville Saluhall</p>
+            <ul class="market-date-list" role="list">
+              <!-- START: DATUMRAD. Kopiera för varje nytt datum. -->
+              <li><strong>Datum meddelas</strong><span>Tid meddelas</span></li>
+              <!-- SLUT: DATUMRAD -->
+            </ul>
+          </article>
+          <!-- SLUT: MARKNAD -->
+
+          <!-- START: MARKNAD -->
+          <article class="place-card">
+            <p class="place-card__type">Lokala marknader</p>
+            <h3>Surte glasbruk</h3>
+            <p class="place-card__location"><strong>Plats:</strong> Surte</p>
+            <ul class="market-date-list" role="list">
+              <!-- START: DATUMRAD. Kopiera för varje nytt datum. -->
+              <li><strong>Datum meddelas</strong><span>Tid meddelas</span></li>
+              <!-- SLUT: DATUMRAD -->
+            </ul>
+          </article>
+          <!-- SLUT: MARKNAD -->
+
+          <!-- Kopiera ett helt marknadskort för att lägga till en marknad. -->
+        </div>
+      </section>
+
+      <section class="where-cta" aria-labelledby="where-cta-title">
+        <p class="where-eyebrow">Planera ditt köp</p>
+        <h2 id="where-cta-title">Vill du handla eller hämta en beställning?</h2>
+        <p>Se vad som finns i sortimentet eller hör av dig om en utlämning, en marknad eller ett besök i gårdsbutiken.</p>
+        <div class="where-cta__actions">
+          <a class="where-button" href="./bi.html">Se gårdsprodukterna</a>
+          <a class="where-button where-button--outline" href="./kontakt.html">Övriga frågor</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-heading">Hitta till oss</p>
+          <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          <p>Besök i gårdsbutiken på förfrågan.</p>
+        </div>
+        <div class="social-icons" role="navigation" aria-label="Mogården i sociala medier">
+          <a href="https://www.instagram.com/mogardensegna/">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100067605017868">Facebook</a>
+        </div>
+        <div class="footer-right">
+          <p class="footer-heading">Kontakta oss</p>
+          <p><a href="./kontakt.html#contact-form-title">Kontaktformulär</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-copyright></p>
+        <nav aria-label="Juridisk information">
+          <a href="./villkor.html">Köpvillkor och företagsuppgifter</a>
+          <a href="./integritet.html">Integritet och personuppgifter</a>
+          <a href="./angra-kop.html">Ångra ett köp</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

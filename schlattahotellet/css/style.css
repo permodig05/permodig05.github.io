@@ -33,10 +33,18 @@ nav{
   transform: translate(-50%, -50%);
   white-space: nowrap;
 }
+.logoc{
+  max-width: 3rem;
+  max-height: 3rem;
+  padding: 0.5rem;
+}
 #logo{
     text-align: center;
     justify-content: center;
     display: flex;
+    max-width: 3rem;
+    max-height: 3rem;
+    padding: 0.5rem;
 }
 h1.logo{
     font-family: 'Great Vibes', cursive;

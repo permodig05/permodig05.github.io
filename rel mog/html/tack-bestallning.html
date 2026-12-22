@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a5e3a">
+    <meta name="description" content="Tack för din beställningsförfrågan till Mogården.">
+    <meta name="robots" content="noindex">
+    <title>Tack för din förfrågan | Mogården</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/bestallning.css">
+    <script defer src="../js/produkter.js"></script>
+    <script defer src="../js/produktkort.js"></script>
+    <script defer src="../js/bestallning-tack.js"></script>
+    <script defer src="../js/copyright.js"></script>
+  </head>
+
+  <body class="subpage" data-order-page="./bestallning.html">
+    <header>
+      <input type="checkbox" id="hamburger" aria-label="Öppna eller stäng menyn" aria-controls="main-navigation">
+      <label for="hamburger" class="hamburger-container" aria-hidden="true">
+        <span class="hamburger-icons"></span>
+      </label>
+
+      <nav id="main-navigation" class="hamburger-overlay" aria-label="Huvudmeny">
+        <div id="logo">
+          <a href="../index.html" aria-label="Mogårdens startsida">
+            <span class="logo">Mogården</span>
+          </a>
+        </div>
+        <hr class="logo-linje">
+        <ul role="list" class="nav-list">
+          <li class="nav-item"><a href="./pagarden.html">På gården</a></li>
+          <li class="nav-item"><a href="./bi.html">Gårdsprodukter</a></li>
+          <li class="nav-item"><a href="./kurser.html">Kurser</a></li>
+          <li class="nav-item"><a href="./harfinnsvi.html">Här finns vi</a></li>
+          <li class="nav-item"><a href="./galleri.html">Galleri</a></li>
+          <li class="nav-item"><a href="./kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mg-cart-toggle" class="mg-cart-toggle"
+              aria-label="Öppna varukorg" aria-controls="mg-cart-panel" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="mg-cart-badge" class="mg-cart-badge" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="order-page order-thanks-page">
+      <section class="order-message order-thanks" aria-labelledby="thanks-title">
+        <span class="order-thanks__icon" aria-hidden="true">✓</span>
+        <h1 id="thanks-title">Tack för din förfrågan!</h1>
+        <p>Din beställningsförfrågan är skickad. Vi kontrollerar tillgänglighet och eventuell frakt och återkommer till dig med ett slutpris.</p>
+        <p>Ett köp blir bindande först när du har fått slutpriset och därefter skriftligen bekräftat beställningen eller betalat varorna. Inget skickas innan dess.</p>
+        <a class="order-primary-link" href="../index.html">Till startsidan</a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-heading">Hitta till oss</p>
+          <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          <p>Besök i gårdsbutiken på förfrågan.</p>
+        </div>
+        <div class="social-icons" role="navigation" aria-label="Mogården i sociala medier">
+          <a href="https://www.instagram.com/mogardensegna/">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100067605017868">Facebook</a>
+        </div>
+        <div class="footer-right">
+          <p class="footer-heading">Kontakta oss</p>
+          <p><a href="./kontakt.html#contact-form-title">Kontaktformulär</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-copyright></p>
+        <nav aria-label="Juridisk information">
+          <a href="./villkor.html">Köpvillkor och företagsuppgifter</a>
+          <a href="./integritet.html">Integritet och personuppgifter</a>
+          <a href="./angra-kop.html">Ångra ett köp</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

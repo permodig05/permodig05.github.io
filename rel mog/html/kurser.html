@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a5e3a">
+    <meta name="description" content="Boka en föreläsning eller praktisk kurs i mjödtillverkning hos Mogården. För grupper från sex personer, pris på förfrågan.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mjödkurser och föreläsningar | Mogården">
+    <meta property="og:description" content="Boka en föreläsning eller praktisk kurs i mjödtillverkning hos Mogården. För grupper från sex personer, pris på förfrågan.">
+    <meta property="og:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta property="og:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mjödkurser och föreläsningar | Mogården">
+    <meta name="twitter:description" content="Boka en föreläsning eller praktisk kurs i mjödtillverkning hos Mogården. För grupper från sex personer, pris på förfrågan.">
+    <meta name="twitter:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta name="twitter:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <title>Mjödkurser och föreläsningar | Mogården</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/kurser.css">
+    <script defer src="../js/produkter.js"></script>
+    <script defer src="../js/produktkort.js"></script>
+    <script defer src="../js/copyright.js"></script>
+  </head>
+
+  <body class="subpage" data-order-page="./bestallning.html">
+    <header>
+      <input type="checkbox" id="hamburger" aria-label="Öppna eller stäng menyn" aria-controls="main-navigation">
+      <label for="hamburger" class="hamburger-container" aria-hidden="true">
+        <span class="hamburger-icons"></span>
+      </label>
+
+      <nav id="main-navigation" class="hamburger-overlay" aria-label="Huvudmeny">
+        <div id="logo">
+          <a href="../index.html" aria-label="Mogårdens startsida">
+            <span class="logo">Mogården</span>
+          </a>
+        </div>
+        <hr class="logo-linje">
+        <ul role="list" class="nav-list">
+          <li class="nav-item"><a href="./pagarden.html">På gården</a></li>
+          <li class="nav-item"><a href="./bi.html">Gårdsprodukter</a></li>
+          <li class="nav-item"><a href="./kurser.html" aria-current="page">Kurser</a></li>
+          <li class="nav-item"><a href="./harfinnsvi.html">Här finns vi</a></li>
+          <li class="nav-item"><a href="./galleri.html">Galleri</a></li>
+          <li class="nav-item"><a href="./kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mg-cart-toggle" class="mg-cart-toggle"
+              aria-label="Öppna varukorg" aria-controls="mg-cart-panel" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="mg-cart-badge" class="mg-cart-badge" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="course-page">
+      <section class="course-hero" aria-labelledby="course-title">
+        <div class="course-hero__content">
+          <p class="course-eyebrow">Bokas efter förfrågan</p>
+          <h1 id="course-title">Mjödkurser och föreläsningar</h1>
+          <p class="course-hero__lead">Lär er mer om mjöd – från historien och grunderna till hur tillverkningen går till i praktiken.</p>
+          <p>Ni väljer själva om gruppen vill boka en föreläsning eller en praktisk kurs tillsammans med oss.</p>
+          <div class="course-actions">
+            <a class="course-button course-button--light" href="./kontakt.html#contact-form-title">Skicka en intresseanmälan</a>
+            <a class="course-button course-button--ghost" href="#upplagg">Jämför uppläggen</a>
+          </div>
+        </div>
+
+        <figure class="course-photo course-hero__photo">
+          <img src="../img/kurser/mjodkurs-klosterbiet.webp" alt="Deltagare arbetar runt ett bord med utrustning för mjödtillverkning"
+               width="1120" height="840" fetchpriority="high">
+          <figcaption>Praktisk mjödkurs hos Klosterbiet</figcaption>
+        </figure>
+
+        <aside class="course-summary" aria-label="Kursinformation i korthet">
+          <dl>
+            <div>
+              <dt>Gruppstorlek</dt>
+              <dd>Från 6 personer</dd>
+            </div>
+            <div>
+              <dt>Upplägg</dt>
+              <dd>Föreläsning eller praktisk kurs</dd>
+            </div>
+            <div>
+              <dt>Pris</dt>
+              <dd>Lämnas på förfrågan</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <!-- Kursalternativen -->
+      <section id="upplagg" class="course-section" aria-labelledby="format-title">
+        <div class="course-section__heading">
+          <p class="course-eyebrow">Två sätt att delta</p>
+          <h2 id="format-title">Välj det upplägg som passar gruppen</h2>
+          <p>Välj mellan en sammanhållen föreläsning och ett längre praktiskt upplägg.</p>
+        </div>
+
+        <div class="course-format-grid">
+          <article class="course-format-card">
+            <p class="course-format-card__tag">Cirka 2 timmar</p>
+            <h3>Föreläsning</h3>
+            <p>Vi berättar om mjödets historia, går igenom grunderna i tillverkningen och fortsätter vidare till mer avancerade delar.</p>
+            <p class="course-format-card__note">Avslutas med en frågestund.</p>
+          </article>
+
+          <article class="course-format-card course-format-card--accent">
+            <p class="course-format-card__tag">Praktiskt tillsammans</p>
+            <h3>Praktisk kurs</h3>
+            <p>Gruppen gör mjöd praktiskt tillsammans med oss som handledare. Vi går igenom momenten i lugn takt under arbetets gång.</p>
+            <p class="course-format-card__note">Kursen tar längre tid och kan delas upp på två träffar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="course-section course-learning" aria-labelledby="learning-title">
+        <div class="course-learning__intro">
+          <p class="course-eyebrow">Från historia till hantverk</p>
+          <h2 id="learning-title">Det här går vi igenom</h2>
+          <p>Innehållet börjar från grunden och kan anpassas med mer fördjupning efter gruppens önskemål.</p>
+          <figure class="course-photo course-photo--detail">
+            <img src="../img/kurser/mjod-i-tennbagare.webp" alt="Mjöd i en tennbägare på ett träbord"
+                 width="540" height="720" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <ol class="course-topic-list">
+          <li>
+            <span aria-hidden="true">1</span>
+            <div>
+              <h3>Mjödets historia</h3>
+              <p>Bakgrunden till drycken och hur mjöd har tillverkats genom historien.</p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">2</span>
+            <div>
+              <h3>Grunderna</h3>
+              <p>Vad som behövs och hur de olika delarna i tillverkningen hänger ihop.</p>
+            </div>
+          </li>
+          <li>
+            <span aria-hidden="true">3</span>
+            <div>
+              <h3>Fördjupning</h3>
+              <p>Mer avancerade delar, vanliga frågor och sådant gruppen vill lära sig mer om.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="course-section course-materials" aria-labelledby="materials-title">
+        <div>
+          <p class="course-eyebrow">Inför den praktiska kursen</p>
+          <h2 id="materials-title">Material och utrustning</h2>
+          <div class="course-materials__text">
+            <p>Deltagarna tar i första hand med det material som behövs till kursen.</p>
+            <p>Om gruppen önskar kan vi hjälpa till med material mot en extra kostnad. Berätta det redan i intresseanmälan så går vi igenom vad som behövs.</p>
+          </div>
+        </div>
+        <figure class="course-photo course-photo--detail course-materials__photo">
+          <img src="../img/kurser/utrustning-mjodkurs.webp" alt="Mätglas, hinkar och redskap på arbetsbordet vid mjödkursen"
+               width="600" height="800" loading="lazy" decoding="async">
+        </figure>
+      </section>
+
+      <section class="course-inquiry" aria-labelledby="inquiry-title">
+        <p class="course-eyebrow">Pris på förfrågan</p>
+        <h2 id="inquiry-title">Skicka en intresseanmälan</h2>
+        <p class="course-inquiry__text">Berätta om ni är intresserade av en föreläsning eller praktisk kurs, ungefär hur många ni är och vilka datum som kan passa.</p>
+        <a class="course-button course-button--dark" href="./kontakt.html#contact-form-title">Gå till kontaktformuläret</a>
+        <p class="course-inquiry__note">Välj “Kurs eller föreläsning” i formuläret.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-heading">Hitta till oss</p>
+          <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          <p>Besök i gårdsbutiken på förfrågan.</p>
+        </div>
+        <div class="social-icons" role="navigation" aria-label="Mogården i sociala medier">
+          <a href="https://www.instagram.com/mogardensegna/">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100067605017868">Facebook</a>
+        </div>
+        <div class="footer-right">
+          <p class="footer-heading">Kontakta oss</p>
+          <p><a href="./kontakt.html#contact-form-title">Kontaktformulär</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-copyright></p>
+        <nav aria-label="Juridisk information">
+          <a href="./villkor.html">Köpvillkor och företagsuppgifter</a>
+          <a href="./integritet.html">Integritet och personuppgifter</a>
+          <a href="./angra-kop.html">Ångra ett köp</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

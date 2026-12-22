@@ -1,0 +1,320 @@
+.where-page {
+  width: min(calc(100% - 2rem), 74rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+}
+
+.where-page h1,
+.where-page h2,
+.where-page h3,
+.where-page p {
+  margin-top: 0;
+}
+
+.where-page p,
+.where-page li,
+.where-page address {
+  line-height: 1.65;
+}
+
+/* Sidans inledning */
+.where-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.8fr);
+  overflow: hidden;
+  background: rgba(255, 247, 234, 0.86);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+.where-intro__content {
+  align-self: center;
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.where-eyebrow {
+  margin-bottom: 0.55rem;
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.where-intro h1 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  line-height: 1.05;
+}
+
+.where-intro__lead {
+  max-width: 35rem;
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+}
+
+.where-intro__media img {
+  width: 100%;
+  height: 100%;
+  min-height: 29rem;
+  object-fit: cover;
+  object-position: center 58%;
+}
+
+.where-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.where-shortcuts a {
+  padding: 0.65rem 0.9rem;
+  color: var(--green);
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.where-shortcuts a:hover {
+  color: var(--dark);
+}
+
+.where-section {
+  scroll-margin-top: 1rem;
+  margin-top: clamp(4rem, 8vw, 7rem);
+}
+
+.where-section__heading {
+  max-width: 47rem;
+  margin-bottom: 1.5rem;
+}
+
+.where-section__heading h2,
+.where-cta h2 {
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+
+.where-section__heading > p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+/* Platskort */
+.place-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.place-grid--markets {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.place-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1.35rem, 3vw, 2rem);
+  background: rgba(255, 247, 234, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(37, 33, 29, 0.08);
+}
+
+.place-card--featured {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 1.5rem 3rem;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border-left: 6px solid var(--green);
+}
+
+.place-card__type {
+  width: fit-content;
+  margin-bottom: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  color: var(--green);
+  background: rgba(74, 94, 58, 0.1);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.place-card h3 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.35rem, 3vw, 1.7rem);
+  line-height: 1.2;
+}
+
+.place-card address {
+  font-style: normal;
+}
+
+.place-card__details {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 1.2rem;
+  padding: 0;
+}
+
+.place-card__details li {
+  list-style: none;
+}
+
+.place-card__location {
+  margin-bottom: 1rem;
+}
+
+.market-date-list {
+  display: grid;
+  gap: 0.55rem;
+  margin: auto 0 0;
+  padding: 0;
+}
+
+.market-date-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.75rem;
+  background: rgba(200, 169, 126, 0.18);
+  border-radius: 10px;
+  list-style: none;
+}
+
+.market-date-list span {
+  color: var(--muted);
+}
+
+.place-card__link {
+  width: fit-content;
+  margin-top: auto;
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.place-card__actions,
+.where-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.place-card__actions {
+  grid-column: 1 / -1;
+}
+
+.where-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: var(--green);
+  border: 1px solid var(--green);
+  border-radius: 999px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.where-button:hover {
+  color: #fff;
+  background: var(--dark);
+  border-color: var(--dark);
+}
+
+.where-button--outline {
+  color: var(--green);
+  background: transparent;
+}
+
+.where-button--outline:hover {
+  color: var(--dark);
+  background: transparent;
+  border-color: var(--dark);
+}
+
+.where-cta {
+  margin-top: clamp(4rem, 8vw, 7rem);
+  padding: clamp(1.75rem, 5vw, 3.5rem);
+  color: #fff;
+  background: var(--green);
+  border-radius: 24px;
+}
+
+.where-cta .where-eyebrow {
+  color: #f2dfc0;
+}
+
+.where-cta p {
+  max-width: 45rem;
+}
+
+.where-cta .where-button {
+  color: var(--green);
+  background: #fff7ea;
+  border-color: #fff7ea;
+}
+
+.where-cta .where-button--outline {
+  color: #fff;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.72);
+}
+
+.where-cta .where-button:hover {
+  color: var(--dark);
+  background: #fff;
+  border-color: #fff;
+}
+
+.where-cta__actions {
+  margin-top: 1.25rem;
+}
+
+/* Mobil */
+@media (max-width: 760px) {
+  .where-intro,
+  .place-card--featured,
+  .place-grid--markets {
+    grid-template-columns: 1fr;
+  }
+
+  .where-intro__media img {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .place-card__actions {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .where-page {
+    width: min(calc(100% - 1.25rem), 74rem);
+  }
+
+  .where-shortcuts,
+  .place-card__actions,
+  .where-cta__actions {
+    display: grid;
+  }
+
+  .where-shortcuts a,
+  .where-button {
+    width: 100%;
+  }
+}

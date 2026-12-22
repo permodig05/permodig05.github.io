@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4a5e3a">
+    <meta name="description" content="Skicka en beställningsförfrågan för Mogårdens honung, bivaxprodukter och ullhantverk.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beställningsförfrågan | Mogården">
+    <meta property="og:description" content="Skicka en beställningsförfrågan till Mogården. Vi återkommer med tillgänglighet, slutpris och frakt.">
+    <meta property="og:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta property="og:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Beställningsförfrågan | Mogården">
+    <meta name="twitter:description" content="Skicka en beställningsförfrågan till Mogården. Vi återkommer med tillgänglighet, slutpris och frakt.">
+    <meta name="twitter:image" content="https://permodig05.github.io/rel%20mog/img/og-mogarden-optimized.jpg">
+    <meta name="twitter:image:alt" content="Mogården – Lokalt, småskaligt och i säsong">
+    <title>Beställningsförfrågan | Mogården</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/bestallning.css">
+    <script defer src="../js/produkter.js"></script>
+    <script defer src="../js/produktkort.js"></script>
+    <script defer src="../js/bestallning.js"></script>
+    <script defer src="../js/copyright.js"></script>
+  </head>
+
+  <body class="subpage" data-order-page="./bestallning.html">
+    <header>
+      <input type="checkbox" id="hamburger" aria-label="Öppna eller stäng menyn" aria-controls="main-navigation">
+      <label for="hamburger" class="hamburger-container" aria-hidden="true">
+        <span class="hamburger-icons"></span>
+      </label>
+
+      <nav id="main-navigation" class="hamburger-overlay" aria-label="Huvudmeny">
+        <div id="logo">
+          <a href="../index.html" aria-label="Mogårdens startsida">
+            <span class="logo">Mogården</span>
+          </a>
+        </div>
+        <hr class="logo-linje">
+        <ul role="list" class="nav-list">
+          <li class="nav-item"><a href="./pagarden.html">På gården</a></li>
+          <li class="nav-item"><a href="./bi.html">Gårdsprodukter</a></li>
+          <li class="nav-item"><a href="./kurser.html">Kurser</a></li>
+          <li class="nav-item"><a href="./harfinnsvi.html">Här finns vi</a></li>
+          <li class="nav-item"><a href="./galleri.html">Galleri</a></li>
+          <li class="nav-item"><a href="./kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mg-cart-toggle" class="mg-cart-toggle"
+              aria-label="Öppna varukorg" aria-controls="mg-cart-panel" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="mg-cart-badge" class="mg-cart-badge" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="order-page">
+      <div class="order-intro">
+        <p class="order-intro__eyebrow">Nästa steg</p>
+        <h1>Skicka beställningsförfrågan</h1>
+        <p>Förfrågan är inte bindande. Vi kontrollerar tillgänglighet och räknar ut frakten efter vikt och leveransadress. Ett köp blir bindande först när du har fått slutpriset och därefter skriftligen bekräftat beställningen eller betalat varorna.</p>
+      </div>
+
+      <noscript>
+        <p class="order-message">JavaScript behöver vara aktiverat för att läsa din varukorg.</p>
+      </noscript>
+
+      <section id="order-empty" class="order-message" aria-labelledby="order-empty-title" hidden>
+        <h2 id="order-empty-title">Din varukorg är tom</h2>
+        <p>Lägg till de produkter du är intresserad av innan du skickar en förfrågan.</p>
+        <a class="order-primary-link" href="./bi.html">Se gårdsprodukterna</a>
+      </section>
+
+      <div id="order-content" class="order-layout" hidden>
+        <section class="order-summary" aria-labelledby="order-summary-title">
+          <div class="order-summary__heading">
+            <h2 id="order-summary-title">Din förfrågan</h2>
+            <button type="button" id="order-edit-cart" class="order-text-button">Ändra antal</button>
+          </div>
+
+          <ul id="order-items" class="order-items" role="list" aria-live="polite"></ul>
+
+          <div class="order-costs">
+            <p><span>Preliminär varusumma</span><strong id="order-subtotal"></strong></p>
+            <p><span>Frakt</span><strong id="order-shipping"></strong></p>
+          </div>
+          <p id="order-price-note" class="order-summary__note"></p>
+          <a class="order-more-link" href="./bi.html">Lägg till fler produkter</a>
+        </section>
+
+        <section class="order-form-card" aria-labelledby="order-form-title">
+          <h2 id="order-form-title">Dina uppgifter</h2>
+          <p id="order-form-help">Fält markerade med * är obligatoriska.</p>
+
+          <form id="order-form" class="order-form"
+                action="https://formsubmit.co/mogardensegna@gmail.com"
+                method="post"
+                aria-describedby="order-form-help order-form-note">
+            <input type="hidden" name="_subject" value="Ny beställningsförfrågan från Mogårdens hemsida">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_autoresponse" value="Tack för din beställningsförfrågan till Mogården. Vi återkommer med tillgänglighet och ett slutpris inklusive eventuell frakt. Ett köp blir bindande först när du därefter skriftligen har bekräftat beställningen eller betalat varorna.">
+            <input type="hidden" id="order-next-input" name="_next">
+            <div id="order-product-fields" hidden></div>
+            <input type="hidden" id="order-subtotal-input" name="Preliminär varusumma">
+            <input type="hidden" id="order-shipping-input" name="Fraktberäkning">
+
+            <!-- Spamfälla -->
+            <div class="form-honey" aria-hidden="true">
+              <label for="order-website">Lämna detta fält tomt</label>
+              <input id="order-website" type="text" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
+
+            <fieldset class="order-fieldset">
+              <legend>Kontaktuppgifter</legend>
+              <div class="order-form-grid">
+                <div class="form-field">
+                  <label for="order-name">Namn *</label>
+                  <input id="order-name" name="Namn" type="text" autocomplete="name" maxlength="100" required>
+                </div>
+
+                <div class="form-field">
+                  <label for="order-email">E-post *</label>
+                  <input id="order-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+                </div>
+
+                <div class="form-field order-form-grid__full">
+                  <label for="order-phone">Telefonnummer *</label>
+                  <input id="order-phone" name="Telefonnummer" type="tel" autocomplete="tel" maxlength="30" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="order-fieldset">
+              <legend>Leveranssätt *</legend>
+              <div class="order-delivery-options">
+                <label class="order-delivery-option">
+                  <input type="radio" name="Leveranssätt" value="Hämta på gården" data-order-delivery="pickup" required>
+                  <span>
+                    <strong>Hämta på gården</strong>
+                    <small>Ingen fraktkostnad</small>
+                  </span>
+                </label>
+
+                <label class="order-delivery-option">
+                  <input type="radio" name="Leveranssätt" value="Utlämning i Lilla Edet" data-order-delivery="pickup_lilla_edet" required>
+                  <span>
+                    <strong>Utlämning i Lilla Edet</strong>
+                    <small>Tid och plats bestäms tillsammans</small>
+                  </span>
+                </label>
+
+                <label class="order-delivery-option">
+                  <input type="radio" name="Leveranssätt" value="Skickas till adress" data-order-delivery="delivery" required>
+                  <span>
+                    <strong>Skickas till adress</strong>
+                    <small>Frakten beräknas senare</small>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset id="order-address" class="order-fieldset order-address" disabled hidden>
+              <legend>Leveransadress</legend>
+              <div class="order-form-grid">
+                <div class="form-field order-form-grid__full">
+                  <label for="order-street">Gatuadress *</label>
+                  <input id="order-street" name="Gatuadress" type="text" autocomplete="shipping street-address" maxlength="200" required>
+                </div>
+
+                <div class="form-field">
+                  <label for="order-postcode">Postnummer *</label>
+                  <input id="order-postcode" name="Postnummer" type="text" autocomplete="shipping postal-code" inputmode="numeric" maxlength="12" required>
+                </div>
+
+                <div class="form-field">
+                  <label for="order-city">Ort *</label>
+                  <input id="order-city" name="Ort" type="text" autocomplete="shipping address-level2" maxlength="100" required>
+                </div>
+
+                <div class="form-field order-form-grid__full">
+                  <label for="order-country">Land *</label>
+                  <input id="order-country" name="Land" type="text" autocomplete="shipping country-name" value="Sverige" readonly required>
+                </div>
+              </div>
+              <p class="order-fieldset__hint">Vi skickar endast inom Sverige. Adressen används för att räkna ut rätt frakt för försändelsens vikt och destination.</p>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="order-comment">Kommentar <span>(valfritt)</span></label>
+              <textarea id="order-comment" name="Kommentar" rows="5" maxlength="1500" placeholder="Till exempel önskat datum, portkod eller annan information."></textarea>
+            </div>
+
+            <p id="order-error" class="order-error" role="alert" hidden></p>
+            <button type="submit" class="order-submit">Skicka beställningsförfrågan</button>
+            <p id="order-form-note" class="order-form__note">
+              Efter att du tryckt på knappen får du göra en kort spamkontroll.
+              Läs om <a href="./villkor.html">hur en beställning blir bindande</a> och
+              <a href="./integritet.html">hur vi hanterar personuppgifter</a>.
+            </p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-heading">Hitta till oss</p>
+          <address>Gennevedsvägen 114<br>441 74 Sollebrunn</address>
+          <p>Besök i gårdsbutiken på förfrågan.</p>
+        </div>
+        <div class="social-icons" role="navigation" aria-label="Mogården i sociala medier">
+          <a href="https://www.instagram.com/mogardensegna/">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100067605017868">Facebook</a>
+        </div>
+        <div class="footer-right">
+          <p class="footer-heading">Kontakta oss</p>
+          <p><a href="./kontakt.html#contact-form-title">Kontaktformulär</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-copyright></p>
+        <nav aria-label="Juridisk information">
+          <a href="./villkor.html">Köpvillkor och företagsuppgifter</a>
+          <a href="./integritet.html">Integritet och personuppgifter</a>
+          <a href="./angra-kop.html">Ångra ett köp</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
